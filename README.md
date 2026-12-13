@@ -13,31 +13,32 @@ You can see a running version of this web application here:
 ```ANSI
 .
 ├── README.md
+├── index.html
 ├── package-lock.json
 ├── package.json
+├── vite.config.mjs
 ├── public
-│   ├── favicon.ico
-│   ├── index.html
-│   └── manifest.json
+│   ├── favicon.ico
+│   └── manifest.json
 └── src
+    ├── App.test.jsx
     ├── components
-    │   ├── AlertDialog.js
-    │   ├── App.js
-    │   ├── Header.js
-    │   ├── HostsInput.js
-    │   ├── HostsTable.js
-    │   ├── Main.js
-    │   ├── Request.js
-    │   └── menu.js
+    │   ├── AlertDialog.jsx
+    │   ├── App.jsx
+    │   ├── Header.jsx
+    │   ├── HostsInput.jsx
+    │   ├── HostsTable.jsx
+    │   ├── Main.jsx
+    │   ├── Request.jsx
+    │   └── menu.jsx
     ├── config.json
     ├── constants
-    │   └── index.js
+    │   └── index.js
     ├── containers
-    │   ├── TableContent.js
-    │   └── TableHeader.js
+    │   ├── TableContent.jsx
+    │   └── TableHeader.jsx
     ├── index.css
-    ├── index.js
-    ├── registerServiceWorker.js
+    ├── index.jsx
     └── services
         └── index.js
 
@@ -45,20 +46,20 @@ You can see a running version of this web application here:
 Application components tree
 
 ```ANSI
-index.js
-  └── App.js
-        ├── Header.js
-        ├── menu.js
-        ├── Main.js
-        │   ├── AlertDialog.js
-        │   ├── HostsInput.js
-        │   └── HostsTable.js
-        │       ├── TableHeader.js
-        │       └── TableContent.js
-        └── Request.js
+index.jsx
+  └── App.jsx
+        ├── Header.jsx
+        ├── menu.jsx
+        ├── Main.jsx
+        │   ├── AlertDialog.jsx
+        │   ├── HostsInput.jsx
+        │   └── HostsTable.jsx
+        │       ├── TableHeader.jsx
+        │       └── TableContent.jsx
+        └── Request.jsx
 
 ```
-- __index.js__ : render App.js to the document
+- __index.jsx__ : render App.jsx to the document
 - __App.js__ : is the wrapper of the application and display the active view.
 - __Header.js__ : top application bar
 - __menu.js__ : left menu for the navigation.
@@ -73,6 +74,15 @@ index.js
     3. Promise => rejected:
         1. display an error message ( -> AlertDialog)
 - __Request.js__ : display current configuration and handle gives the user the possibility to change the number of hosts that can be requested.
+
+## Development
+
+The project is built with [Vite](https://vite.dev).
+
+- `npm start` : start the development server
+- `npm test` : run the tests ([Vitest](https://vitest.dev))
+- `npm run build` : create a production build in `build/`
+- `npm run deploy` : build and publish to GitHub Pages
 
 ## API structure
 
